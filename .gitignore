@@ -1,0 +1,31 @@
+# ROS 2 / Colcon generated directories
+/build/
+/install/
+/log/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# AWS credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# AI model artifacts
+*.pt
+*.onnx
+*.engine
+
+# Recorded telemetry
+*.mcap
+*.db3
+
+# IDE settings
+.vscode/
